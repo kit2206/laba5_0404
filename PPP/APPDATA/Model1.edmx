@@ -1,0 +1,214 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="Хранилище PPModel" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="MaterialP">
+          <Key>
+            <PropertyRef Name="ID_Mat" />
+          </Key>
+          <Property Name="ID_Mat" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Material" Type="nchar" MaxLength="20" />
+          <Property Name="Izmerenie" Type="nchar" MaxLength="10" />
+        </EntityType>
+        <EntityType Name="Oborudovanie">
+          <Key>
+            <PropertyRef Name="ID_oborudovanie" />
+          </Key>
+          <Property Name="ID_oborudovanie" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Oborud" Type="nchar" MaxLength="20" />
+        </EntityType>
+        <EntityType Name="Organizazz">
+          <Key>
+            <PropertyRef Name="ID_Org" />
+          </Key>
+          <Property Name="ID_Org" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Oraniz" Type="nchar" MaxLength="20" />
+        </EntityType>
+        <EntityType Name="Shtatnoe_raspisanie">
+          <Key>
+            <PropertyRef Name="ID_shat" />
+          </Key>
+          <Property Name="ID_shat" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Dolzh" Type="nchar" MaxLength="20" />
+          <Property Name="Podrazd" Type="nchar" MaxLength="20" />
+          <Property Name="ZP" Type="int" />
+          <Property Name="Kol_mest" Type="int" />
+        </EntityType>
+        <EntityType Name="Sotrudnik">
+          <Key>
+            <PropertyRef Name="ID_Sotr" />
+          </Key>
+          <Property Name="ID_Sotr" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="FIO" Type="nchar" MaxLength="30" />
+          <Property Name="Dolchznost" Type="nchar" MaxLength="30" />
+          <Property Name="Porazdelen" Type="nchar" MaxLength="30" />
+          <Property Name="Phone" Type="nchar" MaxLength="10" />
+        </EntityType>
+        <EntityType Name="Tovarr">
+          <Key>
+            <PropertyRef Name="ID_tov" />
+          </Key>
+          <Property Name="ID_tov" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Gotov_tovar" Type="nchar" MaxLength="25" />
+          <Property Name="Izm_t" Type="nchar" MaxLength="10" />
+        </EntityType>
+        <EntityContainer Name="Хранилище PPModelContainer">
+          <EntitySet Name="MaterialP" EntityType="Self.MaterialP" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Oborudovanie" EntityType="Self.Oborudovanie" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Organizazz" EntityType="Self.Organizazz" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Shtatnoe_raspisanie" EntityType="Self.Shtatnoe_raspisanie" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Sotrudnik" EntityType="Self.Sotrudnik" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Tovarr" EntityType="Self.Tovarr" Schema="dbo" store:Type="Tables" />
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="PPModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="MaterialP">
+          <Key>
+            <PropertyRef Name="ID_Mat" />
+          </Key>
+          <Property Name="ID_Mat" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Material" Type="String" MaxLength="20" FixedLength="true" Unicode="true" />
+          <Property Name="Izmerenie" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+        </EntityType>
+        <EntityType Name="Oborudovanie">
+          <Key>
+            <PropertyRef Name="ID_oborudovanie" />
+          </Key>
+          <Property Name="ID_oborudovanie" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Oborud" Type="String" MaxLength="20" FixedLength="true" Unicode="true" />
+        </EntityType>
+        <EntityType Name="Organizazz">
+          <Key>
+            <PropertyRef Name="ID_Org" />
+          </Key>
+          <Property Name="ID_Org" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Oraniz" Type="String" MaxLength="20" FixedLength="true" Unicode="true" />
+        </EntityType>
+        <EntityType Name="Shtatnoe_raspisanie">
+          <Key>
+            <PropertyRef Name="ID_shat" />
+          </Key>
+          <Property Name="ID_shat" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Dolzh" Type="String" MaxLength="20" FixedLength="true" Unicode="true" />
+          <Property Name="Podrazd" Type="String" MaxLength="20" FixedLength="true" Unicode="true" />
+          <Property Name="ZP" Type="Int32" />
+          <Property Name="Kol_mest" Type="Int32" />
+        </EntityType>
+        <EntityType Name="Sotrudnik">
+          <Key>
+            <PropertyRef Name="ID_Sotr" />
+          </Key>
+          <Property Name="ID_Sotr" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="FIO" Type="String" MaxLength="30" FixedLength="true" Unicode="true" />
+          <Property Name="Dolchznost" Type="String" MaxLength="30" FixedLength="true" Unicode="true" />
+          <Property Name="Porazdelen" Type="String" MaxLength="30" FixedLength="true" Unicode="true" />
+          <Property Name="Phone" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+        </EntityType>
+        <EntityType Name="Tovarr">
+          <Key>
+            <PropertyRef Name="ID_tov" />
+          </Key>
+          <Property Name="ID_tov" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Gotov_tovar" Type="String" MaxLength="25" FixedLength="true" Unicode="true" />
+          <Property Name="Izm_t" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+        </EntityType>
+        <EntityContainer Name="PPEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="MaterialP" EntityType="Self.MaterialP" />
+          <EntitySet Name="Oborudovanie" EntityType="Self.Oborudovanie" />
+          <EntitySet Name="Organizazz" EntityType="Self.Organizazz" />
+          <EntitySet Name="Shtatnoe_raspisanie" EntityType="Self.Shtatnoe_raspisanie" />
+          <EntitySet Name="Sotrudnik" EntityType="Self.Sotrudnik" />
+          <EntitySet Name="Tovarr" EntityType="Self.Tovarr" />
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="Хранилище PPModelContainer" CdmEntityContainer="PPEntities">
+          <EntitySetMapping Name="MaterialP">
+            <EntityTypeMapping TypeName="PPModel.MaterialP">
+              <MappingFragment StoreEntitySet="MaterialP">
+                <ScalarProperty Name="ID_Mat" ColumnName="ID_Mat" />
+                <ScalarProperty Name="Material" ColumnName="Material" />
+                <ScalarProperty Name="Izmerenie" ColumnName="Izmerenie" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Oborudovanie">
+            <EntityTypeMapping TypeName="PPModel.Oborudovanie">
+              <MappingFragment StoreEntitySet="Oborudovanie">
+                <ScalarProperty Name="ID_oborudovanie" ColumnName="ID_oborudovanie" />
+                <ScalarProperty Name="Oborud" ColumnName="Oborud" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Organizazz">
+            <EntityTypeMapping TypeName="PPModel.Organizazz">
+              <MappingFragment StoreEntitySet="Organizazz">
+                <ScalarProperty Name="ID_Org" ColumnName="ID_Org" />
+                <ScalarProperty Name="Oraniz" ColumnName="Oraniz" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Shtatnoe_raspisanie">
+            <EntityTypeMapping TypeName="PPModel.Shtatnoe_raspisanie">
+              <MappingFragment StoreEntitySet="Shtatnoe_raspisanie">
+                <ScalarProperty Name="ID_shat" ColumnName="ID_shat" />
+                <ScalarProperty Name="Dolzh" ColumnName="Dolzh" />
+                <ScalarProperty Name="Podrazd" ColumnName="Podrazd" />
+                <ScalarProperty Name="ZP" ColumnName="ZP" />
+                <ScalarProperty Name="Kol_mest" ColumnName="Kol_mest" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Sotrudnik">
+            <EntityTypeMapping TypeName="PPModel.Sotrudnik">
+              <MappingFragment StoreEntitySet="Sotrudnik">
+                <ScalarProperty Name="ID_Sotr" ColumnName="ID_Sotr" />
+                <ScalarProperty Name="FIO" ColumnName="FIO" />
+                <ScalarProperty Name="Dolchznost" ColumnName="Dolchznost" />
+                <ScalarProperty Name="Porazdelen" ColumnName="Porazdelen" />
+                <ScalarProperty Name="Phone" ColumnName="Phone" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Tovarr">
+            <EntityTypeMapping TypeName="PPModel.Tovarr">
+              <MappingFragment StoreEntitySet="Tovarr">
+                <ScalarProperty Name="ID_tov" ColumnName="ID_tov" />
+                <ScalarProperty Name="Gotov_tovar" ColumnName="Gotov_tovar" />
+                <ScalarProperty Name="Izm_t" ColumnName="Izm_t" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Нет" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

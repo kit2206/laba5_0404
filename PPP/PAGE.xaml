@@ -1,0 +1,28 @@
+﻿<Page x:Class="PPP.PAGE"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:PPP"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PAGE">
+
+    <Grid>
+        <Grid.Background>
+            <ImageBrush/>
+        </Grid.Background>
+
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Height="326" Width="269">
+            <Button Content="таблица Номенклатура" Margin="5" Name="vrachBtn" Click="MAT_Click" Height="42" />
+            <Button Content="табица Оборудование" Margin="5" Name="ychotnBtn" Click="ob_CLICK" Height="44" />
+            <Button Content="таблица Организации" Margin="5" Name="ppBtn" Click="ORG_CLICK" Height="31"/>
+            <Button Content="таблица Штатное расписание" Margin="5" Click="SHTAT" Height="35"/>
+            <Button Content="Таблица Сотрудник" Margin="5" Click="SOTR_CLICK" Height="38"/>
+            <Button Content="таблица Товары" Margin="5" Click="tovar_click" Height="41"/>
+
+
+
+        </StackPanel>
+    </Grid>
+</Page>
