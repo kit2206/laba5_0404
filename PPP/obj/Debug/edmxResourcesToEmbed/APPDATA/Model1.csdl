@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="PPModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="MaterialP">
+    <Key>
+      <PropertyRef Name="ID_Mat" />
+    </Key>
+    <Property Name="ID_Mat" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Material" Type="String" MaxLength="20" FixedLength="true" Unicode="true" />
+    <Property Name="Izmerenie" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+  </EntityType>
+  <EntityType Name="Oborudovanie">
+    <Key>
+      <PropertyRef Name="ID_oborudovanie" />
+    </Key>
+    <Property Name="ID_oborudovanie" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Oborud" Type="String" MaxLength="20" FixedLength="true" Unicode="true" />
+  </EntityType>
+  <EntityType Name="Organizazz">
+    <Key>
+      <PropertyRef Name="ID_Org" />
+    </Key>
+    <Property Name="ID_Org" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Oraniz" Type="String" MaxLength="20" FixedLength="true" Unicode="true" />
+  </EntityType>
+  <EntityType Name="Shtatnoe_raspisanie">
+    <Key>
+      <PropertyRef Name="ID_shat" />
+    </Key>
+    <Property Name="ID_shat" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Dolzh" Type="String" MaxLength="20" FixedLength="true" Unicode="true" />
+    <Property Name="Podrazd" Type="String" MaxLength="20" FixedLength="true" Unicode="true" />
+    <Property Name="ZP" Type="Int32" />
+    <Property Name="Kol_mest" Type="Int32" />
+  </EntityType>
+  <EntityType Name="Sotrudnik">
+    <Key>
+      <PropertyRef Name="ID_Sotr" />
+    </Key>
+    <Property Name="ID_Sotr" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FIO" Type="String" MaxLength="30" FixedLength="true" Unicode="true" />
+    <Property Name="Dolchznost" Type="String" MaxLength="30" FixedLength="true" Unicode="true" />
+    <Property Name="Porazdelen" Type="String" MaxLength="30" FixedLength="true" Unicode="true" />
+    <Property Name="Phone" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+  </EntityType>
+  <EntityType Name="Tovarr">
+    <Key>
+      <PropertyRef Name="ID_tov" />
+    </Key>
+    <Property Name="ID_tov" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Gotov_tovar" Type="String" MaxLength="25" FixedLength="true" Unicode="true" />
+    <Property Name="Izm_t" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+  </EntityType>
+  <EntityContainer Name="PPEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="MaterialP" EntityType="Self.MaterialP" />
+    <EntitySet Name="Oborudovanie" EntityType="Self.Oborudovanie" />
+    <EntitySet Name="Organizazz" EntityType="Self.Organizazz" />
+    <EntitySet Name="Shtatnoe_raspisanie" EntityType="Self.Shtatnoe_raspisanie" />
+    <EntitySet Name="Sotrudnik" EntityType="Self.Sotrudnik" />
+    <EntitySet Name="Tovarr" EntityType="Self.Tovarr" />
+  </EntityContainer>
+</Schema>

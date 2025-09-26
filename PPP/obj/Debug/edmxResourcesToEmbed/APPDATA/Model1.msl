@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище PPModelContainer" CdmEntityContainer="PPEntities">
+    <EntitySetMapping Name="MaterialP">
+      <EntityTypeMapping TypeName="PPModel.MaterialP">
+        <MappingFragment StoreEntitySet="MaterialP">
+          <ScalarProperty Name="ID_Mat" ColumnName="ID_Mat" />
+          <ScalarProperty Name="Material" ColumnName="Material" />
+          <ScalarProperty Name="Izmerenie" ColumnName="Izmerenie" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Oborudovanie">
+      <EntityTypeMapping TypeName="PPModel.Oborudovanie">
+        <MappingFragment StoreEntitySet="Oborudovanie">
+          <ScalarProperty Name="ID_oborudovanie" ColumnName="ID_oborudovanie" />
+          <ScalarProperty Name="Oborud" ColumnName="Oborud" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Organizazz">
+      <EntityTypeMapping TypeName="PPModel.Organizazz">
+        <MappingFragment StoreEntitySet="Organizazz">
+          <ScalarProperty Name="ID_Org" ColumnName="ID_Org" />
+          <ScalarProperty Name="Oraniz" ColumnName="Oraniz" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Shtatnoe_raspisanie">
+      <EntityTypeMapping TypeName="PPModel.Shtatnoe_raspisanie">
+        <MappingFragment StoreEntitySet="Shtatnoe_raspisanie">
+          <ScalarProperty Name="ID_shat" ColumnName="ID_shat" />
+          <ScalarProperty Name="Dolzh" ColumnName="Dolzh" />
+          <ScalarProperty Name="Podrazd" ColumnName="Podrazd" />
+          <ScalarProperty Name="ZP" ColumnName="ZP" />
+          <ScalarProperty Name="Kol_mest" ColumnName="Kol_mest" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Sotrudnik">
+      <EntityTypeMapping TypeName="PPModel.Sotrudnik">
+        <MappingFragment StoreEntitySet="Sotrudnik">
+          <ScalarProperty Name="ID_Sotr" ColumnName="ID_Sotr" />
+          <ScalarProperty Name="FIO" ColumnName="FIO" />
+          <ScalarProperty Name="Dolchznost" ColumnName="Dolchznost" />
+          <ScalarProperty Name="Porazdelen" ColumnName="Porazdelen" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Tovarr">
+      <EntityTypeMapping TypeName="PPModel.Tovarr">
+        <MappingFragment StoreEntitySet="Tovarr">
+          <ScalarProperty Name="ID_tov" ColumnName="ID_tov" />
+          <ScalarProperty Name="Gotov_tovar" ColumnName="Gotov_tovar" />
+          <ScalarProperty Name="Izm_t" ColumnName="Izm_t" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
